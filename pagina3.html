@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro</title>
+  <link rel="stylesheet" href="estilospagina3.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="pagina1.html">Noticias</a>
+    <a href="pagina2.html">Admin</a>
+    <a href="pagina3.html" class="active">Registro</a>
+    <a href="pagina4.html">About Us</a>
+  </nav>
+
+  <div class="form-container">
+    <h2>Formulario</h2>
+    <form id="registroForm">
+      <div class="fila">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="text" name="apellido" placeholder="Apellido" required>
+      </div>
+      <div class="fila">
+        <input type="email" name="correo" placeholder="Correo/Email" required>
+        <input type="tel" name="celular" placeholder="Celular">
+      </div>
+      <div class="fila">
+        <input type="date" name="fecha" required>
+        <input type="text" name="estrato" placeholder="Estrato 1-5">
+        <select name="sangre" required>
+          <option value="">Grupo Sanguíneo</option>
+          <option>O+</option><option>O-</option><option>A+</option><option>A-</option>
+          <option>B+</option><option>B-</option><option>AB+</option><option>AB-</option>
+        </select>
+      </div>
+      <p>Género:</p>
+      <label><input type="radio" name="genero" value="Masculino" required> Masculino</label>
+      <label><input type="radio" name="genero" value="Femenino"> Femenino</label>
+
+      <p>Actividades Favoritas:</p>
+      <label><input type="checkbox" name="act" value="futbol"> Futbol</label>
+      <label><input type="checkbox" name="act" value="baloncesto"> Baloncesto</label>
+      <label><input type="checkbox" name="act" value="voleyball"> Voleyball</label>
+      <label><input type="checkbox" name="act" value="ciclismo"> Ciclismo</label>
+      
+
+      <div class="botones">
+        <button type="submit" class="btn-registrar">Registrar</button>
+        <button type="button" class="btn-cancelar" id="cancelarBtn">Cancelar</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('cancelarBtn').addEventListener('click', () => {
+      window.location.href = 'pagina1.html';
+    });
+
+    document.getElementById('registroForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!this.checkValidity()) {
+        alert('Por favor completa todos los campos requeridos.');
+        return;
+      }
+      alert('Formulario enviado correctamente.');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="estilospagina4.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="pagina1.html">Noticias</a></li>
+            <li class="nav-item"><a class="nav-link" href="pagina2.html">Admin</a></li>
+            <li class="nav-item"><a class="nav-link" href="pagina3.html">Sign Up</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown">
+                About
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#mision" onclick="showSection('mision')">Misión</a></li>
+                <li><a class="dropdown-item" href="#vision" onclick="showSection('vision')">Visión</a></li>
+                <li><a class="dropdown-item" href="#equipo" onclick="showSection('equipo')">Equipo de trabajo</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mt-4">
+    <div id="mision-section" class="about-section">
+      <div class="header-container">
+        <h2 class="header-title">Noticias de la empresa</h2>
+        <div class="search-container">
+          <input type="text" class="search-input" placeholder="Search">
+          <button class="search-btn">Search</button>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="mission-section">
+          <h3>Misión</h3>
+          <p>Nuestra misión es proporcionar información precisa, actualizada y relevante, manteniendo a nuestra audiencia informada sobre los eventos más importantes del mundo. Comprometidos con la imparcialidad y la veracidad, buscamos ofrecer una plataforma accesible donde todos puedan conocer y comprender los hechos que moldean nuestra sociedad.</p>
+          
+         <img src="periodico2.jpg" alt="Imagen de nuestra misión" class="mission-image">
+          
+          <div class="button-group">
+            <button class="btn-action" onclick="changeTextSize()">Cambiar tamaño de letra</button>
+            <button class="btn-action" onclick="changeTextColor()">Cambiar color de letra</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="vision-section" class="about-section" style="display: none;">
+      <div class="header-container">
+        <h2 class="header-title">Noticias de la empresa</h2>
+        <div class="search-container">
+          <input type="text" class="search-input" placeholder="Search">
+          <button class="search-btn">Search</button>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="mission-section">
+          <h3>Visión</h3>
+          <p>Ser el referente digital de noticias, reconocido por nuestra calidad informativa y capacidad de adaptación a las necesidades del público. Aspiramos a influir positivamente en la formación de opiniones basadas en hechos, fomentando un espacio de debate respetuoso y constructivo.</p>
+          
+        <img src="brujula.jpg" alt="Imagen de nuestra misión" class="mission-image">
+          
+          <div class="button-group">
+            <button class="btn-action" onclick="changeTextSize()">Cambiar tamaño de letra</button>
+            <button class="btn-action" onclick="changeTextColor()">Cambiar color de letra</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div id="equipo-section" class="about-section" style="display: none;">
+      <div class="header-container">
+        <h2 class="header-title">Noticias de la empresa</h2>
+        <div class="search-container">
+          <input type="text" class="search-input" placeholder="Search">
+          <button class="search-btn">Search</button>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="team-section">
+          <div class="team-carousel">
+            <button class="carousel-btn prev-btn" onclick="prevMember()">‹</button>
+            
+            <div class="team-member">
+              <div class="member-photo"></div>
+              <h4 id="member-name">Nombres personas</h4>
+              <h5 id="member-title">Perfil profesional</h5>
+              <p id="member-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              
+              <div class="carousel-indicators">
+                <span class="indicator active" onclick="showMember(0)"></span>
+                <span class="indicator" onclick="showMember(1)"></span>
+                <span class="indicator" onclick="showMember(2)"></span>
+              </div>
+              
+              <div class="social-icons">
+                <a href="https://www.facebook.com/?locale=es_LA" class="social-icon facebook">f</a>
+                <a href="https://x.com/?lang=es" class="social-icon twitter">t</a>
+                <a href="https://co.linkedin.com" class="social-icon linkedin">in</a>
+              </div>
+            </div>
+            
+            <button class="carousel-btn next-btn" onclick="nextMember()">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/bootstrap.bundle.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>
